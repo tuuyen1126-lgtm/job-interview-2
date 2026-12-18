@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Interview Phrases – Unit 2 &amp; 3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EDF2F7; --paper:#FFFFFF; --ink:#14213D; --mute:#4F5F7A; --line:#C9D3E0;
+  --blue:#2447E0; --blue-soft:#E4EAFD; --mark:#FFD34E;
+  --ok:#17794F; --ok-bg:#DDF3E8; --bad:#B8344A; --bad-bg:#FBE1E5;
+  --font:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.55}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.hidden{display:none!important}
+.hl{background:linear-gradient(transparent 58%,var(--mark) 58%)}
+.vi-note{color:var(--mute);font-size:15px}
+
+/* gate */
+#gate{position:fixed;inset:0;background:var(--bg);z-index:50;display:flex;align-items:center;justify-content:center;padding:24px}
+.gate-box{width:100%;max-width:520px}
+.gate-box h1{font-size:40px;line-height:1.1;margin:0 0 12px;font-weight:800}
+.gate-box p{margin:0 0 24px;color:var(--mute)}
+.gate-box label{display:block;font-weight:600;margin-bottom:8px}
+.gate-row{display:flex;gap:12px}
+.gate-row input{flex:1;min-width:0;padding:14px 16px;border:2px solid var(--ink);border-radius:6px;background:#fff;font-size:18px}
+.btn{border:2px solid var(--ink);background:var(--ink);color:#fff;padding:12px 22px;border-radius:6px;font-weight:700;font-size:17px}
+.btn:hover{background:#243459}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:rgba(20,33,61,.08)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+
+/* layout */
+.app{display:grid;grid-template-columns:280px 1fr;min-height:100vh}
+aside.rail{background:var(--ink);color:#fff;padding:32px 24px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:28px}
+.rail h1{font-size:24px;line-height:1.2;margin:0;font-weight:800}
+.rail .sub{color:#B8C4DC;font-size:14px;margin-top:6px}
+.who{font-size:14px;color:#B8C4DC}
+.who b{color:#fff;font-size:16px;display:block}
+.who button{background:none;border:0;color:#B8C4DC;text-decoration:underline;padding:0;font-size:13px}
+nav.steps{display:flex;flex-direction:column;gap:6px}
+nav.steps button{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;text-align:left;background:transparent;border:0;color:#DCE4F5;padding:12px 14px;border-radius:6px;border-left:4px solid transparent;font-weight:600}
+nav.steps button small{font-weight:500;color:#9FB0CF;font-size:13px}
+nav.steps button:hover{background:rgba(255,255,255,.08)}
+nav.steps button.on{background:#fff;color:var(--ink);border-left-color:var(--mark)}
+nav.steps button.on small{color:var(--mute)}
+.sync{margin-top:auto;font-size:13px;color:#9FB0CF}
+main{padding:40px 48px 80px;max-width:1040px;width:100%}
+h2{font-size:32px;line-height:1.2;margin:0 0 6px;font-weight:800}
+.lead{margin:0 0 28px;color:var(--mute);max-width:62ch}
+.panel{animation:none}
+
+/* brainstorm */
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.topics button{background:var(--paper);border:2px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+.topics button.on{border-color:var(--ink);background:var(--ink);color:#fff}
+.topics .n{opacity:.7;font-weight:500;margin-left:6px}
+.prompt{background:var(--paper);border-left:6px solid var(--blue);padding:18px 22px;margin-bottom:22px}
+.prompt strong{display:block;font-size:22px;line-height:1.3}
+.add-row{display:flex;gap:10px;margin-bottom:12px}
+.add-row input{flex:1;min-width:0;padding:13px 15px;border:2px solid var(--ink);border-radius:6px;background:#fff}
+.bank-title{font-weight:700;margin:22px 0 4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--blue-soft);border:1px solid #B7C5F5;border-radius:6px;padding:8px 12px;text-align:left;line-height:1.3}
+.chip b{display:block;font-size:16px}
+.chip span{font-size:13px;color:var(--mute)}
+.chip:hover{background:#D3DDFB}
+.ideas{list-style:none;margin:26px 0 0;padding:0;border-top:2px solid var(--ink)}
+.ideas li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.ideas .tx{flex:1}
+.ideas .tag{font-size:12px;font-weight:700;color:var(--ok);background:var(--ok-bg);padding:2px 8px;border-radius:4px;white-space:nowrap;margin-top:3px}
+.ideas .rm{background:none;border:0;color:var(--mute);font-size:20px;line-height:1;padding:2px 6px}
+.ideas .rm:hover{color:var(--bad)}
+.empty{color:var(--mute);padding:16px 0}
+.nextbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:36px;flex-wrap:wrap}
+
+/* learn */
+.tools{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.switch{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.switch input{width:20px;height:20px;accent-color:var(--blue)}
+.grp{margin-top:30px}
+.grp h3{margin:0;font-size:21px;font-weight:700}
+.grp .vi-note{margin:0 0 8px}
+.rows{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:48px minmax(0,1.5fr) minmax(0,1fr) auto;gap:14px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.spk{width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);background:#fff;display:grid;place-items:center;padding:0;flex:none}
+.spk:hover{background:var(--mark)}
+.spk svg{width:22px;height:22px}
+.en{font-size:20px;font-weight:700;line-height:1.3}
+.ipa{color:var(--mute);font-size:14px}
+.ex{color:var(--mute);font-size:15px;margin-top:4px}
+.ex b{color:var(--ink);font-weight:600}
+.vi{font-size:18px;font-weight:600;transition:filter .15s}
+.hide-vi .vi:not(.show){filter:blur(7px);cursor:pointer;user-select:none}
+.known{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;white-space:nowrap;padding-top:8px}
+.known input{width:20px;height:20px;accent-color:var(--ok)}
+.prog{font-weight:700}
+
+/* practice */
+.qtabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px}
+.qtabs button{background:var(--paper);border:2px solid var(--line);border-radius:6px;padding:10px 12px;text-align:left;font-weight:700;font-size:15px;line-height:1.3}
+.qtabs button small{display:block;font-weight:500;color:var(--mute)}
+.qtabs button.on{border-color:var(--ink)}
+.qbox{background:var(--paper);border:2px solid var(--ink);border-radius:8px;padding:28px}
+.qbox h3{margin:0 0 4px;font-size:24px}
+.qmeta{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);margin-bottom:14px;font-weight:600}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin-bottom:22px}
+.bar i{display:block;height:100%;background:var(--blue)}
+.q-prompt{font-size:24px;font-weight:700;line-height:1.35;margin:0 0 18px}
+.q-prompt.gap{font-weight:600}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{background:#fff;border:2px solid var(--line);border-radius:6px;padding:14px 16px;text-align:left;font-weight:600;font-size:18px}
+.opt:hover:not([disabled]){border-color:var(--ink)}
+.opt.right{background:var(--ok-bg);border-color:var(--ok);color:#0E5636}
+.opt.wrong{background:var(--bad-bg);border-color:var(--bad);color:#8A2336}
+.listen-row{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.link{background:none;border:0;color:var(--blue);text-decoration:underline;padding:0;font-size:15px}
+.fb{margin-top:18px;padding:14px 16px;border-radius:6px;font-weight:600}
+.fb.ok{background:var(--ok-bg);color:#0E5636}
+.fb.no{background:var(--bad-bg);color:#8A2336}
+.tiles,.slots{display:flex;flex-wrap:wrap;gap:10px;min-height:56px}
+.slots{border-bottom:3px solid var(--ink);padding-bottom:10px;margin-bottom:18px}
+.tile{background:var(--mark);border:2px solid var(--ink);border-radius:6px;padding:8px 14px;font-weight:700;font-size:19px}
+.tile[disabled]{opacity:.25;cursor:default}
+.slots .tile{background:#fff}
+.score{font-size:56px;font-weight:800;line-height:1}
+.score small{font-size:24px;color:var(--mute);font-weight:600}
+.qactions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+
+/* results */
+.res{width:100%;border-collapse:collapse;margin-top:12px;background:var(--paper)}
+.res th,.res td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}
+.res th{border-bottom:2px solid var(--ink);font-size:14px}
+.mini{display:inline-block;width:120px;height:8px;background:var(--line);border-radius:4px;overflow:hidden;vertical-align:middle;margin-right:8px}
+.mini i{display:block;height:100%;background:var(--ok)}
+
+@media (max-width:860px){
+  .app{grid-template-columns:1fr}
+  aside.rail{position:static;height:auto;padding:20px;gap:16px}
+  nav.steps{flex-direction:row;flex-wrap:wrap}
+  nav.steps button{grid-template-columns:auto;padding:10px 12px;flex:1 1 45%}
+  nav.steps button small{display:none}
+  .sync{margin-top:0}
+  main{padding:24px 18px 60px}
+  .row{grid-template-columns:44px 1fr;}
+  .row .vi,.row .known{grid-column:2}
+  .opts{grid-template-columns:1fr}
+  .qtabs{grid-template-columns:1fr 1fr}
+  h2{font-size:27px}
+}
+
+
+.idea-list{display:flex;flex-direction:column;gap:10px}
+.idea{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:6px;padding:14px 16px}
+.idea:hover:not([disabled]){border-color:var(--ink)}
+.idea .mk{width:34px;height:34px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:18px;color:transparent}
+.idea .en{font-size:19px;font-weight:600;line-height:1.35}
+.idea .why{display:block;font-size:15px;font-weight:600;margin-top:6px}
+.idea.right{background:var(--ok-bg);border-color:var(--ok)}
+.idea.right .mk{background:var(--ok);border-color:var(--ok);color:#fff}
+.idea.right .why{color:#0E5636}
+.idea.wrong{background:var(--bad-bg);border-color:var(--bad)}
+.idea.wrong .mk{background:var(--bad);border-color:var(--bad);color:#fff}
+.idea.wrong .why{color:#8A2336}
+
+.arow2{border-bottom:1px solid var(--line)}
+.arow2 .arow{border-bottom:0;padding-bottom:6px}
+.inl{display:flex;gap:8px;align-items:center}
+.inl .field{flex:1;min-width:0}
+.btn.sm{padding:9px 16px;font-size:15px;flex:none}
+.field.okf{border-color:var(--ok);background:var(--ok-bg)}
+.field.badf{border-color:var(--bad);background:var(--bad-bg)}
+.rmsg{margin:0 0 12px 62px;padding:8px 12px;border-radius:6px;font-weight:600;font-size:16px}
+.rmsg.ok{background:var(--ok-bg);color:#0E5636}
+.rmsg.no{background:var(--bad-bg);color:#8A2336}
+.brow .rmsg,.crow .rmsg{margin-left:0;margin-top:12px;margin-bottom:0}
+@media (max-width:860px){.rmsg{margin-left:0}}
+/* tasks */
+.note-box{background:var(--blue-soft);border-left:6px solid var(--blue);padding:14px 18px;margin:0 0 22px;font-weight:600}
+.note-box .vi-note{font-weight:400;display:block}
+.field{width:100%;padding:12px 14px;border:2px solid var(--line);border-radius:6px;background:#fff}
+.field:focus{border-color:var(--ink)}
+textarea.field{min-height:84px;resize:vertical}
+.arow{display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,1.2fr);gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.brow{padding:18px 0;border-bottom:1px solid var(--line)}
+.brow .q-prompt{margin-bottom:12px}
+.opt.sel{background:var(--blue-soft);border-color:var(--blue)}
+.crow{padding:16px 0;border-bottom:1px solid var(--line)}
+.crow .en{margin-bottom:2px}
+.crow .vi-note{margin-bottom:8px}
+.tlist{border-top:2px solid var(--ink)}
+.cnt{font-weight:700}
+@media (max-width:860px){.arow{grid-template-columns:44px 1fr}.arow .field{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div id="gate">
+  <form class="gate-box" id="gateForm">
+    <h1>Job interview phrases</h1>
+    <p>Brainstorm ideas, study 17 useful phrases with Vietnamese meanings, then practise with three tasks.<br>
+    <span class="vi-note">Nghĩ ý tưởng, học 17 cụm từ có nghĩa tiếng Việt, rồi luyện tập với 3 bài.</span></p>
+    <label for="nameIn">Your name / Tên của bạn</label>
+    <div class="gate-row">
+      <input id="nameIn" autocomplete="name" maxlength="60" required>
+      <button class="btn" type="submit">Start</button>
+    </div>
+  </form>
+</div>
+
+<div class="app">
+  <aside class="rail">
+    <div>
+      <h1>Job interview phrases</h1>
+      <div class="sub">Unit 2 and Unit 3</div>
+    </div>
+    <div class="who"><span>Learner</span><b id="whoName"></b><button type="button" id="switchUser">Not you? Change name</button></div>
+    <nav class="steps" id="steps" aria-label="Steps"></nav>
+    <div class="sync" id="sync"></div>
+  </aside>
+
+  <main>
+    <!-- 1 BRAINSTORM -->
+    <section class="panel" id="p1">
+      <h2>1. Brainstorm</h2>
+      <p class="lead">Read each idea and tap it. You will see ✓ if it fits the topic, or ✗ if it does not. You can tap each idea once.<br>
+      <span class="vi-note">Đọc từng ý rồi bấm vào. ✓ là đúng với chủ đề, ✗ là chưa phù hợp. Mỗi ý chỉ bấm được một lần.</span></p>
+      <div class="topics" id="topics"></div>
+      <div class="prompt"><strong id="tTitle"></strong><span class="vi-note" id="tVi"></span></div>
+      <div class="idea-list" id="ideaGrid"></div>
+      <div class="nextbar"><span class="prog" id="ideaCount"></span><button class="btn" data-go="2">Next: learn the phrases</button></div>
+    </section>
+
+    <!-- 2 LEARN -->
+    <section class="panel hidden" id="p2">
+      <h2>2. Learn the phrases</h2>
+      <p class="lead">17 phrases from the two units. Tap the speaker to listen and read the examples. Then practise in step 3. Your teacher will check part of it.<br>
+      <span class="vi-note">Bấm loa để nghe và đọc ví dụ. Sau đó luyện tập ở bước 3. Cô sẽ chấm một phần.</span></p>
+      <div id="learn"></div>
+      <div class="nextbar"><span></span><button class="btn" data-go="3">Next: practise</button></div>
+    </section>
+
+    <!-- 3 PRACTISE -->
+    <section class="panel hidden" id="p3">
+      <h2>3. Practice</h2>
+      <div class="note-box">Tasks A and C are checked by your teacher, so you will not see a score for them. Task B tells you right away with a sound and a ✓ or ✗.<span class="vi-note">Bài A và C do cô chấm nên bạn sẽ không thấy điểm. Bài B báo đúng hoặc sai ngay bằng âm thanh và ✓ hoặc ✗.</span></div>
+      <div class="qtabs" id="qtabs"></div>
+      <div id="qarea"></div>
+    </section>
+
+    <!-- 4 RESULTS -->
+    <section class="panel hidden" id="p4">
+      <h2>4. My progress</h2>
+      <p class="lead">Your work is sent to your teacher automatically.<br><span class="vi-note">Bài làm của bạn được gửi cho giáo viên tự động.</span></p>
+      <div id="results"></div>
+    </section>
+  </main>
+</div>
+
+<script>
+(function(){
+'use strict';
+
+/* ====== SETTINGS FOR THE TEACHER ====== */
+// Paste the Google Apps Script web app URL (Deploy > Web app) between the quotes.
+const ENDPOINT = '';
+// Tab of the Google Sheet that receives results (gid from the sheet URL).
+const SHEET_GID = 2019132748;
+/* ====================================== */
+
+const KEY = 'job_interview_phrases_u2_u3_v1';
+
+const P = [
+ {id:1,g:'A',t:'np',en:'Preparing carefully',bf:'preparing carefully',ipa:'/prɪˈperɪŋ ˈkerfəli/',vi:'chuẩn bị cẩn thận',ex:'Candidates feel calmer after {{preparing carefully}} for the interview.'},
+ {id:2,g:'A',t:'vp',en:'Feel more confident',bf:'feel more confident',ipa:'/fiːl mɔːr ˈkɑːnfɪdənt/',vi:'cảm thấy tự tin hơn',ex:'Practising with a friend can help you {{feel more confident}}.'},
+ {id:3,g:'A',t:'vp',en:'Research the company',bf:'research the company',ipa:'/rɪˈsɜːrtʃ ðə ˈkʌmpəni/',vi:'tìm hiểu công ty',ex:'Before the interview, you should {{research the company}}.'},
+ {id:4,g:'A',t:'vp',en:'Share my experience',bf:'share my experience',ipa:'/ʃer maɪ ɪkˈspɪriəns/',vi:'chia sẻ kinh nghiệm của tôi',ex:'In the interview, I would like to {{share my experience}} with your team.'},
+ {id:5,g:'A',t:'np',en:'Difficult interview questions',bf:'difficult interview questions',ipa:'/ˈdɪfɪkəlt ˈɪntərvjuː ˈkwestʃənz/',vi:'câu hỏi phỏng vấn khó',ex:'I practise my answers to {{difficult interview questions}} with a friend.'},
+ {id:6,g:'A',t:'vp',en:'Be punctual',bf:'be punctual',ipa:'/biː ˈpʌŋktʃuəl/',vi:'đúng giờ',ex:'Candidates should {{be punctual}} and arrive ten minutes early.'},
+ {id:7,g:'B',t:'vp',en:'Create a positive/negative impression',bf:'create a negative impression',ipa:'/kriˈeɪt ə ˈpɑːzətɪv/ˈneɡətɪv ɪmˈpreʃən/',vi:'tạo ấn tượng tích cực/tiêu cực',ex:'Arriving late can {{create a negative impression}} immediately.'},
+ {id:8,g:'B',t:'vp',en:'Maintain eye contact',bf:'maintain eye contact',ipa:'/meɪnˈteɪn aɪ ˈkɑːntækt/',vi:'duy trì giao tiếp bằng mắt',ex:'Candidates should {{maintain eye contact}} to look confident.'},
+ {id:9,g:'B',t:'np',en:'Good posture',bf:'good posture',ipa:'/ɡʊd ˈpɑːstʃər/',vi:'tư thế tốt',ex:'Sitting with {{good posture}} makes candidates look more professional.'},
+ {id:10,g:'B',t:'vp',en:'Listen carefully',bf:'listen carefully',ipa:'/ˈlɪsən ˈkerfəli/',vi:'lắng nghe cẩn thận',ex:'Candidates should {{listen carefully}} to each question.'},
+ {id:11,g:'B',t:'vp',en:'Avoid checking your phone',bf:'avoid checking your phone',ipa:'/əˈvɔɪd ˈtʃekɪŋ jʊr foʊn/',vi:'tránh kiểm tra điện thoại',ex:'During the interview, please {{avoid checking your phone}}.'},
+ {id:12,g:'B',t:'np',en:'Lack of professionalism',bf:'lack of professionalism',ipa:'/læk əv prəˈfeʃənəˌlɪzəm/',vi:'thiếu tính chuyên nghiệp',ex:'Using your phone in an interview shows a {{lack of professionalism}}.'},
+ {id:13,g:'C',t:'vp',en:'Be an active listener',bf:'be an active listener',ipa:'/biː ən ˈæktɪv ˈlɪsənər/',vi:'trở thành người lắng nghe tích cực',ex:'In a group interview, candidates should {{be an active listener}}.'},
+ {id:14,g:'C',t:'vp',en:'Keep comments concise',bf:'keep comments concise',ipa:'/kiːp ˈkɑːments kənˈsaɪs/',vi:'giữ ý kiến ngắn gọn',ex:'Please {{keep comments concise}} so everyone can speak.'},
+ {id:15,g:'C',t:'vp',en:'Support your opinion',bf:'support your opinion',ipa:'/səˈpɔːrt jʊr əˈpɪnjən/',vi:'ủng hộ ý kiến của bạn',ex:'You should {{support your opinion}} with a clear reason.'},
+ {id:16,g:'C',t:'vp',en:'Build on others’ ideas',bf:'build on others’ ideas',ipa:'/bɪld ɑːn ˈʌðərz aɪˈdiːəz/',vi:'phát triển dựa trên ý tưởng của người khác',ex:'A good team member knows how to {{build on others’ ideas}}.'},
+ {id:17,g:'C',t:'vp',en:'Encourage quieter members',bf:'encourage quieter members',ipa:'/ɪnˈkɜːrɪdʒ ˈkwaɪətər ˈmembərz/',vi:'khuyến khích những thành viên ít nói',ex:'It is kind to {{encourage quieter members}} to share their ideas.'}
+];
+const byId = id => P.find(p => p.id === id);
+const GROUPS = {
+  A:{t:'Before the interview',v:'Chuẩn bị trước buổi phỏng vấn'},
+  B:{t:'During the interview',v:'Cách cư xử trong buổi phỏng vấn'},
+  C:{t:'In a group discussion',v:'Kỹ năng thảo luận nhóm'}
+};
+const TOPICS = [
+ {id:'t1',t:'What should candidates do in a job interview?',v:'Ứng viên nên làm gì khi đi phỏng vấn?',yes:'Good idea. Candidates should do this.',no:'Not a good idea.',
+  items:[
+  {ok:1,en:'Be punctual and arrive early.',vi:'Đúng giờ và đến sớm.'},
+  {ok:1,en:'Maintain eye contact with the interviewer.',vi:'Duy trì giao tiếp bằng mắt với nhà tuyển dụng.'},
+  {ok:1,en:'Sit with good posture.',vi:'Ngồi với tư thế tốt.'},
+  {ok:1,en:'Listen carefully to each question.',vi:'Lắng nghe cẩn thận từng câu hỏi.'},
+  {ok:1,en:'Share my experience with clear examples.',vi:'Chia sẻ kinh nghiệm với ví dụ rõ ràng.'},
+  {ok:0,en:'Check my phone while the interviewer is talking.',vi:'Xem điện thoại khi nhà tuyển dụng đang nói.',why:'Checking your phone shows a lack of professionalism.'},
+  {ok:0,en:'Interrupt the interviewer to look confident.',vi:'Ngắt lời nhà tuyển dụng để trông tự tin.',why:'Interrupting is rude. Listen carefully instead.'},
+  {ok:0,en:'Arrive late and explain after the interview.',vi:'Đến muộn rồi giải thích sau buổi phỏng vấn.',why:'Arriving late creates a negative impression.'}]},
+ {id:'t2',t:'What should candidates avoid in a job interview?',v:'Ứng viên nên tránh điều gì khi đi phỏng vấn?',yes:'Yes. Candidates should avoid this.',no:'No. This is good behaviour, so do not avoid it.',
+  items:[
+  {ok:1,en:'Checking my phone during the interview.',vi:'Xem điện thoại trong buổi phỏng vấn.'},
+  {ok:1,en:'Interrupting the interviewer.',vi:'Ngắt lời nhà tuyển dụng.'},
+  {ok:1,en:'Arriving late.',vi:'Đến muộn.'},
+  {ok:1,en:'Showing a lack of professionalism.',vi:'Thể hiện sự thiếu chuyên nghiệp.'},
+  {ok:1,en:'Giving very long answers with no clear point.',vi:'Trả lời quá dài và không rõ ý chính.'},
+  {ok:0,en:'Listening carefully to each question.',vi:'Lắng nghe cẩn thận từng câu hỏi.',why:'This is good behaviour. Do it!'},
+  {ok:0,en:'Maintaining eye contact.',vi:'Duy trì giao tiếp bằng mắt.',why:'This is good behaviour. Do it!'},
+  {ok:0,en:'Researching the company before the interview.',vi:'Tìm hiểu công ty trước buổi phỏng vấn.',why:'This is good preparation. Do it!'}]},
+ {id:'t3',t:'How can you prepare before an interview?',v:'Bạn có thể chuẩn bị gì trước buổi phỏng vấn?',yes:'Good idea. This is a good way to prepare.',no:'Not a good way to prepare.',
+  items:[
+  {ok:1,en:'Research the company.',vi:'Tìm hiểu công ty.'},
+  {ok:1,en:'Practise answers to difficult interview questions.',vi:'Luyện trả lời các câu hỏi phỏng vấn khó.'},
+  {ok:1,en:'Prepare carefully so I feel more confident.',vi:'Chuẩn bị cẩn thận để cảm thấy tự tin hơn.'},
+  {ok:1,en:'Prepare examples to share my experience.',vi:'Chuẩn bị ví dụ để chia sẻ kinh nghiệm.'},
+  {ok:1,en:'Plan my trip so I can be punctual.',vi:'Lên kế hoạch di chuyển để đúng giờ.'},
+  {ok:0,en:'Do not prepare, because interviews are always easy.',vi:'Không chuẩn bị vì phỏng vấn lúc nào cũng dễ.',why:'Preparing carefully helps you feel more confident.'},
+  {ok:0,en:'Learn nothing about the company.',vi:'Không tìm hiểu gì về công ty.',why:'Researching the company shows you are serious.'},
+  {ok:0,en:'Plan to ask about leave and overtime first.',vi:'Định hỏi về nghỉ phép và làm thêm giờ trước tiên.',why:'These questions are better left until later.'}]},
+ {id:'t4',t:'What are your tips for group and online interviews?',v:'Bạn có lời khuyên nào cho phỏng vấn nhóm và phỏng vấn online?',yes:'Good tip.',no:'Not a good tip.',
+  items:[
+  {ok:1,en:'Be an active listener.',vi:'Trở thành người lắng nghe tích cực.'},
+  {ok:1,en:'Keep comments concise.',vi:'Giữ ý kiến ngắn gọn.'},
+  {ok:1,en:'Support my opinion with a reason.',vi:'Đưa lý do để ủng hộ ý kiến của mình.'},
+  {ok:1,en:'Build on other people’s ideas.',vi:'Phát triển dựa trên ý tưởng của người khác.'},
+  {ok:1,en:'Encourage quieter members to speak.',vi:'Khuyến khích những thành viên ít nói phát biểu.'},
+  {ok:0,en:'Talk as much as possible.',vi:'Nói càng nhiều càng tốt.',why:'Others need time to speak. Keep comments concise.'},
+  {ok:0,en:'Interrupt others to stand out.',vi:'Ngắt lời người khác để nổi bật.',why:'Interrupting is not respectful. Be an active listener.'},
+  {ok:0,en:'Ignore quieter members.',vi:'Bỏ qua những thành viên ít nói.',why:'Encourage quieter members to share their ideas.'}]}
+];
+
+/* ---------- state ---------- */
+const TASK_B = [3,6,12,10,16,7,9,14];   // fill-the-gap sentences
+const TASK_C = [4,2,11,8,15,17];        // write-your-own-sentence phrases
+function blank(){return {name:'',sid:'',brain:{t1:{},t2:{},t3:{},t4:{}},order:{},ans:{A:{},B:{},C:{}},res:{A:{},B:{},C:{}},opts:{},dirty:[]};}
+let S = load() || blank();
+if(!S.ans){S.ans={A:{},B:{},C:{}};S.opts={};S.dirty=[];}
+if(!S.res){S.res={A:{},B:{},C:{}};}
+if(!S.order||Array.isArray(S.brain.t1)){S.brain={t1:{},t2:{},t3:{},t4:{}};S.order={};}
+let step = 1, topic = 0, tsel = 'A';
+
+function load(){try{const r=localStorage.getItem(KEY);return r?JSON.parse(r):null;}catch(e){return null;}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+const esc = t => String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function speak(t){try{if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(String(t).replace('/',' or '));u.lang='en-US';u.rate=.85;speechSynthesis.speak(u);}catch(e){}}
+const SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+const spkBtn = t => '<button type="button" class="spk" data-say="'+esc(t)+'" aria-label="Listen">'+SPK+'</button>';
+function exHtml(p){return esc(p.ex).replace(/\{\{(.+?)\}\}/g,'<b class="hl">$1</b>');}
+function usesPhrase(txt){const l=txt.toLowerCase();return P.some(p=>l.includes(p.en.toLowerCase())||l.includes(p.bf.toLowerCase()));}
+// loose check that a sentence contains a phrase (allows -s, -ed, -ing endings)
+function containsPhrase(txt,p){
+  const l=txt.toLowerCase(),skip=['a','an','the','my','your','of','on','to','be'];
+  const words=p.bf.toLowerCase().replace(/[^a-z’' ]/g,' ').split(/\s+/).filter(w=>w&&!skip.includes(w));
+  return words.every(w=>l.includes(w.slice(0,Math.max(4,w.length-3))));
+}
+const ideaTotal = () => Object.values(S.brain).reduce((n,o)=>n+Object.keys(o).length,0);
+const filled = o => Object.values(o).filter(v=>String(v).trim()!=='').length;
+
+/* ---------- sending answers to the teacher's Google Sheet ---------- */
+let rt = null;
+function mark(k){if(!S.dirty.includes(k))S.dirty.push(k);report();}
+function report(){save();renderSteps();clearTimeout(rt);rt=setTimeout(send,900);}
+function buildItem(k){
+  const [t,id]=k.split(':');
+  if(t==='R'){
+    const T=TOPICS.find(x=>x.id===id),B=S.brain[id];
+    const idx=Object.keys(B).map(Number);
+    const lines=idx.map(i=>(T.items[i].ok?'✓ ':'✗ ')+T.items[i].en);
+    const right=idx.filter(i=>T.items[i].ok).length;
+    return {key:k,task:'Brainstorm',phrase:T.t,answer:lines.join('\n'),ref:T.items.filter(x=>x.ok).map(x=>x.en).join('\n'),note:right+' ✓ and '+(idx.length-right)+' ✗ of '+idx.length+' tapped'};
+  }
+  const p=byId(+id);
+  if(t==='A')return {key:k,task:'A. Meaning',phrase:p.en,answer:S.ans.A[id]||'',ref:p.vi,note:''};
+  if(t==='B'){const c=byId(+S.ans.B[id]);return {key:k,task:'B. Fill the gap',phrase:p.ex.replace(/\{\{(.+?)\}\}/g,'_____'),answer:c?c.bf:'',ref:p.bf,note:c?(c.id===p.id?'correct':'wrong'):''};}
+  if(t==='C'){const x=S.ans.C[id]||'';return {key:k,task:'C. Own sentence',phrase:p.en,answer:x,ref:p.vi,note:x.trim()?(containsPhrase(x,p)?'uses the phrase':'phrase not found: check'):''};}
+  return null;
+}
+function send(){
+  if(!ENDPOINT||!S.dirty.length){if(!ENDPOINT)setSync('');return;}
+  const keys=S.dirty.slice();
+  const body={gid:SHEET_GID,sid:S.sid,name:S.name,time:new Date().toLocaleString('en-GB'),items:keys.map(buildItem).filter(Boolean)};
+  setSync('Saving…');
+  fetch(ENDPOINT,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(body)})
+    .then(()=>{S.dirty=S.dirty.filter(k=>!keys.includes(k));save();setSync('Sent to your teacher');})
+    .catch(()=>setSync('Could not send. Check your internet.'));
+}
+function setSync(t){$('#sync').textContent=t;}
+
+/* ---------- shell ---------- */
+function renderSteps(){
+  const items=[
+    [1,'1. Brainstorm',ideaTotal()+' tapped'],
+    [2,'2. Study phrases',''],
+    [3,'3. Practice',(filled(S.ans.A)+Object.keys(S.res.B).length+filled(S.ans.C))+' done'],
+    [4,'4. My progress','']
+  ];
+  $('#steps').innerHTML=items.map(i=>'<button type="button" data-go="'+i[0]+'" class="'+(step===i[0]?'on':'')+'"><span>'+i[1]+'</span><small>'+i[2]+'</small></button>').join('');
+}
+function go(n){
+  step=n;
+  for(let i=1;i<=4;i++)$('#p'+i).classList.toggle('hidden',i!==n);
+  if(n===1)renderBrain();
+  if(n===2)renderLearn();
+  if(n===3)renderTasks();
+  if(n===4)renderSent();
+  renderSteps();
+  window.scrollTo({top:0});
+}
+
+/* ---------- 1 brainstorm ---------- */
+function orderFor(T){
+  if(!S.order[T.id]){S.order[T.id]=shuffle(T.items.map((x,i)=>i));save();}
+  return S.order[T.id];
+}
+function renderBrain(){
+  const T=TOPICS[topic],B=S.brain[T.id];
+  $('#topics').innerHTML=TOPICS.map((t,i)=>'<button type="button" data-topic="'+i+'" class="'+(i===topic?'on':'')+'">Topic '+(i+1)+'<span class="n">'+Object.keys(S.brain[t.id]).length+'/'+t.items.length+'</span></button>').join('');
+  $('#tTitle').textContent=T.t;
+  $('#tVi').textContent=T.v;
+  $('#ideaGrid').innerHTML=orderFor(T).map(i=>{
+    const it=T.items[i],done=B[i]!==undefined;
+    const cls=done?(it.ok?' right':' wrong'):'';
+    const mark=done?(it.ok?'✓':'✗'):'';
+    const msg=done?'<span class="why">'+esc(it.ok?T.yes:(it.why||T.no))+'</span>':'';
+    return '<button type="button" class="idea'+cls+'" data-idea="'+i+'"'+(done?' disabled':'')+'><span class="mk">'+mark+'</span><span><span class="en">'+esc(it.en)+'</span><span class="vi-note" style="display:block">'+esc(it.vi)+'</span>'+msg+'</span></button>';
+  }).join('');
+  const n=Object.keys(B).length;
+  $('#ideaCount').textContent=n+' of '+T.items.length+' ideas tapped in this topic';
+}
+
+/* ---------- 2 study ---------- */
+function renderLearn(){
+  $('#learn').innerHTML=['A','B','C'].map(g=>{
+    const rows=P.filter(p=>p.g===g).map(p=>
+      '<div class="row">'+spkBtn(p.en)+
+      '<div><div class="en">'+esc(p.en)+'</div><div class="ipa">'+esc(p.ipa)+'</div><div class="ex">'+exHtml(p)+'</div></div>'+
+      '<div class="vi">'+esc(p.vi)+'</div><span></span></div>').join('');
+    return '<div class="grp"><h3>'+GROUPS[g].t+'</h3><p class="vi-note">'+GROUPS[g].v+'</p><div class="rows">'+rows+'</div></div>';
+  }).join('');
+}
+
+/* ---------- 3 practice: A and C are checked by the teacher, B is graded by the page ---------- */
+const sumRes = o => Object.values(o).filter(v=>v===1).length;
+const TASKS = {
+  A:{t:'A. What does it mean?',v:'Viết nghĩa tiếng Việt',d:'Read or listen to each phrase. Type its meaning in Vietnamese.',n:()=>P.length,f:()=>filled(S.ans.A),u:'answered'},
+  B:{t:'B. Fill the gap',v:'Chọn cụm từ đúng',d:'Choose the phrase that fits each sentence. You will hear a sound for a right or wrong answer.',n:()=>TASK_B.length,f:()=>Object.keys(S.res.B).length,s:()=>sumRes(S.res.B),u:'checked'},
+  C:{t:'C. Write your own sentence',v:'Tự viết câu',d:'Write one sentence about a job interview with each phrase.',n:()=>TASK_C.length,f:()=>filled(S.ans.C),u:'written'}
+};
+function optsFor(id){
+  if(!S.opts[id]){const p=byId(id);S.opts[id]=shuffle([p,...shuffle(P.filter(x=>x.id!==id&&x.t===p.t)).slice(0,3)]).map(x=>x.id);save();}
+  return S.opts[id];
+}
+const msg = (ok,text) => '<div class="rmsg '+(ok?'ok':'no')+'">'+(ok?'✓ ':'✗ ')+text+'</div>';
+/* sounds for task B (no speech) */
+let AC=null;
+function beep(ok){
+  try{
+    AC=AC||new (window.AudioContext||window.webkitAudioContext)();
+    if(AC.state==='suspended')AC.resume();
+    const t=AC.currentTime;
+    const tone=(f,st,d,type,v)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.setValueAtTime(f,t+st);
+      g.gain.setValueAtTime(0.0001,t+st);g.gain.exponentialRampToValueAtTime(v,t+st+0.02);g.gain.exponentialRampToValueAtTime(0.0001,t+st+d);
+      o.connect(g);g.connect(AC.destination);o.start(t+st);o.stop(t+st+d+0.05);};
+    if(ok){tone(660,0,.18,'sine',.28);tone(880,.12,.3,'sine',.28);}
+    else{tone(190,0,.3,'sawtooth',.16);tone(140,.14,.4,'sawtooth',.16);}
+  }catch(e){}
+}
+function renderTasks(){
+  $('#qtabs').innerHTML=Object.keys(TASKS).map(k=>'<button type="button" data-q="'+k+'" class="'+(k===tsel?'on':'')+'">'+TASKS[k].t+'<small>'+TASKS[k].f()+' of '+TASKS[k].n()+' '+TASKS[k].u+'</small></button>').join('');
+  const T=TASKS[tsel];let h='<h3 style="margin:0">'+T.t+'</h3><p class="vi-note" style="margin:0 0 4px">'+T.v+'</p><p>'+T.d+'</p><div class="tlist">';
+  if(tsel==='A'){
+    h+=P.map(p=>'<div class="arow">'+spkBtn(p.en)+'<div class="en">'+esc(p.en)+'</div><input class="field" data-a="'+p.id+'" value="'+esc(S.ans.A[p.id]||'')+'" placeholder="Nghĩa tiếng Việt…" autocomplete="off"></div>').join('');
+  }else if(tsel==='B'){
+    h+=TASK_B.map((id,i)=>{const p=byId(id),sel=+S.ans.B[id],r=S.res.B[id],done=r!==undefined;
+      return '<div class="brow"><p class="q-prompt gap">'+(i+1)+'. '+esc(p.ex).replace(/\{\{(.+?)\}\}/g,'<span class="hl">_______</span>')+'</p><div class="opts">'+
+        optsFor(id).map(o=>{const cls=done?(o===id?' right':(o===sel?' wrong':'')):'';return '<button type="button" class="opt'+cls+'" data-b="'+id+'" data-o="'+o+'"'+(done?' disabled':'')+'>'+esc(byId(o).bf)+'</button>';}).join('')+'</div>'+
+        (done?msg(r,r?'Correct.':'Not quite. The answer is: <b>'+esc(p.bf)+'</b>'):'')+'</div>';}).join('');
+  }else{
+    h+=TASK_C.map(id=>{const p=byId(id);
+      return '<div class="crow"><div class="en">'+esc(p.en)+'</div><div class="vi-note">'+esc(p.vi)+'</div><textarea class="field" data-c="'+id+'" placeholder="Write your sentence here…" maxlength="300">'+esc(S.ans.C[id]||'')+'</textarea></div>';}).join('');
+  }
+  $('#qarea').innerHTML=h+'</div>';
+}
+function refreshTabCounts(){
+  const b=document.querySelector('#qtabs [data-q="'+tsel+'"] small');if(b)b.textContent=TASKS[tsel].f()+' of '+TASKS[tsel].n()+' '+TASKS[tsel].u;
+  renderSteps();
+}
+
+/* ---------- 4 what I have sent ---------- */
+function renderSent(){
+  const row=(n,v,t,x)=>'<tr><td>'+n+'</td><td><span class="mini"><i style="width:'+(t?Math.round(Math.min(v,t)/t*100):0)+'%"></i></span>'+x+'</td></tr>';
+  let h='<table class="res"><thead><tr><th>Activity</th><th>Progress</th></tr></thead><tbody>';
+  h+=row('Brainstorm ideas',ideaTotal(),TOPICS.reduce((n,t)=>n+t.items.length,0),ideaTotal()+' of '+TOPICS.reduce((n,t)=>n+t.items.length,0)+' tapped');
+  h+=row(TASKS.A.t,TASKS.A.f(),TASKS.A.n(),TASKS.A.f()+' of '+TASKS.A.n()+' answered (your teacher will check)');
+  h+=row(TASKS.B.t,TASKS.B.s(),TASKS.B.n(),TASKS.B.s()+' correct of '+TASKS.B.n()+' ('+TASKS.B.f()+' answered)');
+  h+=row(TASKS.C.t,TASKS.C.f(),TASKS.C.n(),TASKS.C.f()+' of '+TASKS.C.n()+' written (your teacher will check)');
+  h+='</tbody></table><div class="nextbar"><span class="vi-note">Bạn có thể quay lại sửa bài bất cứ lúc nào. Giáo viên sẽ xem phiên bản mới nhất.</span><button class="btn ghost" data-go="3">Back to tasks</button></div>';
+  $('#results').innerHTML=h;
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.say){speak(t.dataset.say);return;}
+  if(t.dataset.go){go(+t.dataset.go);return;}
+  if(t.dataset.topic!==undefined){topic=+t.dataset.topic;renderBrain();return;}
+  if(t.dataset.idea!==undefined){const T=TOPICS[topic],i=+t.dataset.idea;if(S.brain[T.id][i]!==undefined)return;S.brain[T.id][i]=T.items[i].ok?1:0;speak(T.items[i].en);mark('R:'+T.id);renderBrain();return;}
+  if(t.dataset.q){tsel=t.dataset.q;renderTasks();return;}
+  if(t.dataset.b){const id=+t.dataset.b;if(S.res.B[id]!==undefined)return;const o=+t.dataset.o;S.ans.B[id]=o;S.res.B[id]=o===id?1:0;beep(o===id);mark('B:'+id);renderTasks();return;}
+});
+let typing={};
+document.addEventListener('input',e=>{
+  const el=e.target,kind=el.dataset.a?'A':el.dataset.c?'C':null;if(!kind)return;
+  const id=el.dataset.a||el.dataset.c;
+  S.ans[kind][id]=el.value;
+  clearTimeout(typing[kind+id]);
+  typing[kind+id]=setTimeout(()=>{mark(kind+':'+id);refreshTabCounts();},700);
+});
+$('#gateForm').addEventListener('submit',e=>{
+  e.preventDefault();const n=$('#nameIn').value.trim();if(!n)return;
+  if(S.name!==n){S=blank();S.name=n;S.sid=n+'-'+Date.now().toString(36);}
+  start();report();
+});
+$('#switchUser').addEventListener('click',()=>{
+  if(!confirm('Start as a different learner? Your saved answers on this device will be cleared.'))return;
+  S=blank();save();$('#gate').classList.remove('hidden');$('#nameIn').value='';$('#nameIn').focus();
+});
+function start(){
+  $('#gate').classList.add('hidden');
+  $('#whoName').textContent=S.name;
+  if(!ENDPOINT)console.warn('ENDPOINT is empty: answers are saved on this device only.');
+  go(1);
+  if(S.dirty.length)report();
+}
+
+if(S.name){start();}else{$('#nameIn').focus();}
+})();
+</script>
+</body>
+</html>
